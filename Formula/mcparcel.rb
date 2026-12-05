@@ -5,13 +5,13 @@
 class Mcparcel < Formula
   desc "Local MCP runtime with 1Password-backed credentials and team catalogs"
   homepage "https://github.com/dedene/mcparcel"
-  version "0.4.2"
+  version "0.4.3"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/dedene/mcparcel/releases/download/v0.4.2/mcparcel_0.4.2_darwin_arm64.tar.gz"
-      sha256 "ffb34ca153f02248df3ef1e98ab5379a24b9359ddb29c3372cadac8a38d99912"
+      url "https://github.com/dedene/mcparcel/releases/download/v0.4.3/mcparcel_0.4.3_darwin_arm64.tar.gz"
+      sha256 "b314624c0a6c1f2e079f9c8cac0a0751c31bc8c1489e7977aa82b3c2333408cd"
 
       define_method(:install) do
         bin.install "mcparcel"
@@ -21,15 +21,15 @@ class Mcparcel < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/dedene/mcparcel/releases/download/v0.4.2/mcparcel_0.4.2_linux_amd64.tar.gz"
-      sha256 "f5949d8335a991ee6342b042fc95bd93d7fa19b7805f32d3f35c64659e47da5f"
+      url "https://github.com/dedene/mcparcel/releases/download/v0.4.3/mcparcel_0.4.3_linux_amd64.tar.gz"
+      sha256 "9ff81bf7a10e74c32e32cb37b54cea1d909594dbd7eee855179bedbf0ffbd329"
       define_method(:install) do
         bin.install "mcparcel"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/dedene/mcparcel/releases/download/v0.4.2/mcparcel_0.4.2_linux_arm64.tar.gz"
-      sha256 "88e05876b9f88b968745eeabd5548ed2d609ad6ee33fdee412201b7cb1da1a60"
+      url "https://github.com/dedene/mcparcel/releases/download/v0.4.3/mcparcel_0.4.3_linux_arm64.tar.gz"
+      sha256 "df2175729e8a2ee646210334867e18a4c4061efbf99925c9378e3bc603ad752e"
       define_method(:install) do
         bin.install "mcparcel"
       end
